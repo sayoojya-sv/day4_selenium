@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-03T11:05:14 IST" name="Default suite" finished-at="2025-11-03T11:05:14 IST" duration-ms="187">
+    <groups>
+    </groups>
+    <test started-at="2025-11-03T11:05:14 IST" name="Default test" finished-at="2025-11-03T11:05:14 IST" duration-ms="187">
+      <class name="org.ictkerala.test.testcases.TestClass">
+        <test-method is-config="true" signature="beforetest()[pri:0, instance:org.ictkerala.test.testcases.TestClass@662ac478]" started-at="2025-11-03T11:05:14 IST" name="beforetest" finished-at="2025-11-03T11:05:14 IST" duration-ms="29" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforetest -->
+        <test-method is-config="true" signature="beforeclass()[pri:0, instance:org.ictkerala.test.testcases.TestClass@662ac478]" started-at="2025-11-03T11:05:14 IST" name="beforeclass" finished-at="2025-11-03T11:05:14 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeclass -->
+        <test-method is-config="true" signature="beforemeth()[pri:0, instance:org.ictkerala.test.testcases.TestClass@662ac478]" started-at="2025-11-03T11:05:14 IST" name="beforemeth" finished-at="2025-11-03T11:05:14 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemeth -->
+        <test-method signature="xc01()[pri:1, instance:org.ictkerala.test.testcases.TestClass@662ac478]" started-at="2025-11-03T11:05:14 IST" name="xc01" finished-at="2025-11-03T11:05:14 IST" duration-ms="17" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- xc01 -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:org.ictkerala.test.testcases.TestClass@662ac478]" started-at="2025-11-03T11:05:14 IST" name="aftermethod" finished-at="2025-11-03T11:05:14 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="beforemeth()[pri:0, instance:org.ictkerala.test.testcases.TestClass@662ac478]" started-at="2025-11-03T11:05:14 IST" name="beforemeth" finished-at="2025-11-03T11:05:14 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemeth -->
+        <test-method signature="tc03()[pri:2, instance:org.ictkerala.test.testcases.TestClass@662ac478]" started-at="2025-11-03T11:05:14 IST" name="tc03" finished-at="2025-11-03T11:05:14 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc03 -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:org.ictkerala.test.testcases.TestClass@662ac478]" started-at="2025-11-03T11:05:14 IST" name="aftermethod" finished-at="2025-11-03T11:05:14 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="beforemeth()[pri:0, instance:org.ictkerala.test.testcases.TestClass@662ac478]" started-at="2025-11-03T11:05:14 IST" name="beforemeth" finished-at="2025-11-03T11:05:14 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemeth -->
+        <test-method signature="tc02()[pri:3, instance:org.ictkerala.test.testcases.TestClass@662ac478]" started-at="2025-11-03T11:05:14 IST" name="tc02" finished-at="2025-11-03T11:05:14 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc02 -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:org.ictkerala.test.testcases.TestClass@662ac478]" started-at="2025-11-03T11:05:14 IST" name="aftermethod" finished-at="2025-11-03T11:05:14 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="afterclass()[pri:0, instance:org.ictkerala.test.testcases.TestClass@662ac478]" started-at="2025-11-03T11:05:14 IST" name="afterclass" finished-at="2025-11-03T11:05:14 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterclass -->
+        <test-method is-config="true" signature="aftertest()[pri:0, instance:org.ictkerala.test.testcases.TestClass@662ac478]" started-at="2025-11-03T11:05:14 IST" name="aftertest" finished-at="2025-11-03T11:05:14 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftertest -->
+      </class> <!-- org.ictkerala.test.testcases.TestClass -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
